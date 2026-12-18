@@ -1,6 +1,8 @@
 # Does AI Have Taste?
 **Benchmarking vision-language models, CLIP and human judgment on outfit compatibility.**
-UVA AI course final project, Fall 2026.
+UVA AI course final project, Fall 2026 (CS 4710 Artificial Intelligence), built by a 4-person team.
+
+**My contributions (Ambreen Gandhi):** I trained the CLIP models: the contrastive (InfoNCE) head on frozen CLIP features and full CLIP fine-tuning (`fashion_taste/train.py`), which raised compatibility AUC from 0.64 to 0.92 and beat the published 2018 specialist model (0.86–0.88). I also contributed to other parts of the project.
 
 We test whether AI models judge outfits the way people do, and *where* they fail:
 1. **Standard benchmarks** on Polyvore Outfits: real vs. random outfits (AUC) and fill-in-the-blank (accuracy).
@@ -12,7 +14,7 @@ We test whether AI models judge outfits the way people do, and *where* they fail
    (direct, reason-first, rubric, few-shot), broken down by rule.
 
 ## How to run
-Open **`notebooks/run_on_colab.ipynb`** in Google Colab (File → Open notebook → GitHub → `riyaghate/fashion-taste`),
+Open **`notebooks/run_on_colab.ipynb`** in Google Colab (File → Open notebook → GitHub → `ambreen20-star/fashion-taste`),
 switch to a T4 GPU, and run the cells in order. Everything saves to Google Drive and resumes after disconnects.
 
 ## Repository layout
