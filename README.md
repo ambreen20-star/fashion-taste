@@ -40,7 +40,7 @@ switch to a T4 GPU, and run the cells in order. Everything saves to Google Drive
 ## Team roles
 | Person | Owns | Manual work |
 |---|---|---|
-| Riya Ghate (nmy4vs) | Colab runs: data, embeddings, training (cells 1–10, 15–16) | Run the data download (cell 5); keep the fine-tuning tab alive |
+| Member 1 | Colab runs: data, embeddings, training (cells 1–10, 15–16) | Run the data download (cell 5); keep the fine-tuning tab alive |
 | Member 2 | Gemini runs (cell 12) and prompting ablation | Get the API key, re-run daily until done; validation labeler #1 |
 | Member 3 | Trick outfits and validation (cells 8, 13) | Validation labeler #2; spot-check examples |
 | Member 4 | Survey and demo (cells 11, 14, 17) | Build the form, **send it out by 11/24**, get 20+ responses; take demo photos |
